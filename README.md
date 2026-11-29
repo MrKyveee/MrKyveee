@@ -27,16 +27,3 @@
   <li style="margin-bottom: 6px;">☐ Conseguir minha primeira oportunidade como Desenvolvedor Júnior</li>
   <li style="margin-bottom: 6px;">☐ Desenvolver um white label reutilizável para diferentes empresas</li>
 </ul>
-
-<h3>Contato</h3>
-<p>
-  <a href="mailto:mrkyveedeveloper@gmail.com" style="text-decoration: none; margin-right: 8px;">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/kayky-oliveira-silva-3a3100376/" target="_blank" style="text-decoration: none; margin-right: 8px;">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/MrKyveee" target="_blank" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
